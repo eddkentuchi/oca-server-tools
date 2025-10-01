@@ -1,6 +1,6 @@
 {
     "name": "Views Migration to v17",
-    "version": "17.0.1.0.0",
+    "version": "18.0.1.0.0",
     "author": "ODOO SA,ADHOC SA,Odoo Community Association (OCA)",
     "description": """
 Patch modules views related to this change https://github.com/odoo/odoo/pull/104741
